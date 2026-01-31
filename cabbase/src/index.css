@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer{
+    .container{
+        @apply max-w-330 mx-auto; 
+    }
+}
